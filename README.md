@@ -21,7 +21,7 @@
 - 🔭 I'm currently working on **Discord bots** @ [**Unknown Projects**](https://github.com/Official-Unknown-Projects)
 - 🌱 I'm currently learning **new ways to enhance bot functionality**
 - 💬 Ask me about **Discord.js, bot development, and server automation**
-- 🌍 Based in the **United States** `UTC -04:00`
+- 🌍 Based in **EST (US East / Canada)** `UTC -05:00`
 - 😄 Pronouns: **he/him**
 - 🏅 **GitHub Developer Program Member**
 
@@ -61,11 +61,11 @@
 
 ---
 
-## 🐍 Contribution Graph
+## 📈 Contribution Graph
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/damedev8976-2/damedev8976-2/output/github-snake-dark.svg)
+[![Damion's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=damedev8976-2&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=5865F2&line=5865F2&point=c9d1d9)](https://github.com/damedev8976-2)
 
 </div>
 
