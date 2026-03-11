@@ -16,6 +16,12 @@
 
 ---
 
+## ⚠️ Old Account Notice
+
+> **This is my new account.** My previous account was [`@damedev8976`](https://github.com/damedev8976) — if you see identical repos/content, that's why. This is the real, active one. ✅
+
+---
+
 ## 🧑‍💻 About Me
 
 - 🔭 I'm currently working on **Discord bots** @ [**Unknown Projects**](https://github.com/Official-Unknown-Projects)
