@@ -27,7 +27,7 @@
 - 🔭 I'm currently working on **Discord bots** @ [**Unknown Projects**](https://github.com/Official-Unknown-Projects)
 - 🌱 I'm currently learning **new ways to enhance bot functionality**
 - 💬 Ask me about **Discord.js, bot development, and server automation**
-- 🌍 Based in **EST (US East / Canada)** `UTC -05:00`
+- 🌍 Based in **EST (Pennsylavania, United States)** `UTC -05:00`
 - 😄 Pronouns: **he/him**
 - 🏅 **GitHub Developer Program Member**
 
